@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TuneMix</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="body">
+
+  <!-- ================= HEADER ================= -->
+
+  <header id="header">
+    <div id="logo">
+      <h1 id="app-title">TuneMix</h1>
+    </div>
+
+    <nav id="navbar">
+      <ul id="nav-list">
+        <li id="nav-offres"><a href="#">Offres</a></li>
+        <li id="nav-discover"><a href="#">Découvrir TuneMix</a></li>
+        <li id="nav-music"><a href="#">Musique</a></li>
+        <li id="nav-login"><a href="#">Connexion</a></li>
+        <li id="nav-register"><a href="#">Inscription</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ================= MAIN ================= -->
+
+  <main id="main-content">
+
+    <section id="music-player">
+
+      <img
+        id="album-cover"
+        src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600"
+        alt="Album Cover"
+      >
+
+      <h2 id="song-title">Midnight Dreams</h2>
+
+      <p id="artist-name">Luna Waves</p>
+
+      <div id="controls">
+
+        <button id="play-btn">▶ Play</button>
+
+        <button id="pause-btn">⏸ Pause</button>
+
+        <button id="next-btn">⏭ Next</button>
+
+      </div>
+
+      <div id="progress-container">
+
+        <input
+          id="progress-bar"
+          type="range"
+          min="0"
+          max="100"
+          value="35"
+        >
+
+      </div>
+
+    </section>
+
+    <!-- ================= TOP TRACKS ================= -->
+
+    <section id="top-tracks">
+
+      <h2 id="tracks-title">Top Tracks</h2>
+
+      <div id="tracks-container">
+
+        <div id="track-1" class="track-card">
+          <img
+            id="track-img-1"
+            src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=400"
+            alt=""
+          >
+        </div>
+
+        <div id="track-2" class="track-card">
+          <img
+            id="track-img-2"
+            src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400"
+            alt=""
+          >
+        </div>
+
+        <div id="track-3" class="track-card">
+          <img
+            id="track-img-3"
+            src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?w=400"
+            alt=""
+          >
+        </div>
+
+        <div id="track-4" class="track-card">
+          <img
+            id="track-img-4"
+            src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=400"
+            alt=""
+          >
+        </div>
+
+        <div id="track-5" class="track-card">
+          <img
+            id="track-img-5"
+            src="https://images.unsplash.com/photo-1487215078519-e21cc028cb29?w=400"
+            alt=""
+          >
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

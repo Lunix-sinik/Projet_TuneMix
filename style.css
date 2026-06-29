@@ -1,0 +1,218 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#f8fbff,#eef3ff,#fff8ff);
+    color:#222;
+}
+
+/* HEADER */
+
+#header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#000;
+    flex-wrap:wrap;
+}
+
+#app-title{
+    color:white;
+    font-size:2rem;
+}
+
+#nav-list{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+#nav-list a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+#nav-list a:hover{
+    color:#42a5ff;
+}
+
+/* PLAYER */
+
+#main-content{
+    padding:40px 8%;
+}
+
+#music-player{
+
+    max-width:450px;
+    margin:auto;
+
+    background:white;
+
+    border-radius:30px;
+
+    padding:30px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.1);
+
+    text-align:center;
+}
+
+#album-cover{
+
+    width:100%;
+    border-radius:25px;
+
+    margin-bottom:20px;
+}
+
+#song-title{
+    font-size:2rem;
+}
+
+#artist-name{
+    color:#777;
+    margin:10px 0 25px;
+}
+
+#controls{
+
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+#controls button{
+
+    border:none;
+    padding:14px 24px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+    color:white;
+
+    background:linear-gradient(135deg,#5ea7ff,#ff5cb8);
+
+    transition:.3s;
+}
+
+#controls button:hover{
+    transform:translateY(-3px);
+}
+
+#progress-container{
+    margin-top:30px;
+}
+
+#progress-bar{
+    width:100%;
+}
+
+/* TOP TRACKS */
+
+#top-tracks{
+
+    margin-top:60px;
+}
+
+#tracks-title{
+    margin-bottom:20px;
+}
+
+#tracks-container{
+
+    display:flex;
+
+    overflow-x:auto;
+
+    gap:20px;
+
+    padding-bottom:20px;
+
+    scroll-behavior:smooth;
+}
+
+.track-card{
+
+    min-width:180px;
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+
+    flex-shrink:0;
+}
+
+.track-card img{
+
+    width:100%;
+    display:block;
+}
+
+/* Scrollbar */
+
+#tracks-container::-webkit-scrollbar{
+    height:8px;
+}
+
+#tracks-container::-webkit-scrollbar-thumb{
+    background:#5ea7ff;
+    border-radius:20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+#header{
+
+    flex-direction:column;
+
+    gap:20px;
+}
+
+#nav-list{
+
+    flex-direction:column;
+
+    text-align:center;
+
+    gap:15px;
+}
+
+#music-player{
+
+    width:100%;
+}
+
+#controls{
+
+    flex-direction:column;
+}
+
+#controls button{
+
+    width:100%;
+}
+
+.track-card{
+
+    min-width:150px;
+}
+
+}
